@@ -1,0 +1,178 @@
+{
+  "formatVersion": "1.0",
+  "exportedAtUtc": "2026-02-06T10:00:00Z",
+  "source": {
+    "app": "TrelloDesktop",
+    "appVersion": "0.1.0"
+  },
+  "board": {
+    "name": "TrelloDesktop - Gantt Plan",
+    "desc": "Importuojama pavyzdine lenta su Gantt tipo grafiku (terminai ir priklausomybes korteliu aprasymuose).",
+    "isArchived": false,
+    "lists": [
+      {
+        "name": "Milestones",
+        "isArchived": false,
+        "pos": 1024,
+        "cards": [
+          {
+            "name": "M1 - Core UI+API",
+            "desc": "Start: 2026-02-10; End: 2026-02-24; Goal: Boards/Lists/Cards + Import/Export base.",
+            "due": "2026-02-24T17:00:00Z",
+            "isArchived": false,
+            "pos": 1024,
+            "labels": [
+              { "name": "Milestone", "color": "purple" }
+            ]
+          },
+          {
+            "name": "M2 - Backup Restore",
+            "desc": "Start: 2026-02-25; End: 2026-03-10; Depends on: M1.",
+            "due": "2026-03-10T17:00:00Z",
+            "isArchived": false,
+            "pos": 2048,
+            "labels": [
+              { "name": "Milestone", "color": "purple" }
+            ]
+          },
+          {
+            "name": "M3 - UX Polish",
+            "desc": "Start: 2026-03-11; End: 2026-03-24; Depends on: M2.",
+            "due": "2026-03-24T17:00:00Z",
+            "isArchived": false,
+            "pos": 3072,
+            "labels": [
+              { "name": "Milestone", "color": "purple" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Backlog",
+        "isArchived": false,
+        "pos": 2048,
+        "cards": [
+          {
+            "name": "Settings UI for API key/token",
+            "desc": "Start: 2026-02-10; End: 2026-02-12; Owner: Desktop app; Priority: High.",
+            "due": "2026-02-12T16:00:00Z",
+            "isArchived": false,
+            "pos": 1024,
+            "labels": [
+              { "name": "Security", "color": "red" },
+              { "name": "UI", "color": "blue" }
+            ]
+          },
+          {
+            "name": "Card edit form (name/desc/due)",
+            "desc": "Start: 2026-02-13; End: 2026-02-17; Depends on: Settings UI for API key/token.",
+            "due": "2026-02-17T16:00:00Z",
+            "isArchived": false,
+            "pos": 2048,
+            "labels": [
+              { "name": "Feature", "color": "green" }
+            ]
+          },
+          {
+            "name": "Search and filtering in cards list",
+            "desc": "Start: 2026-02-18; End: 2026-02-20; Depends on: Card edit form.",
+            "due": "2026-02-20T16:00:00Z",
+            "isArchived": false,
+            "pos": 3072,
+            "labels": [
+              { "name": "UX", "color": "orange" }
+            ]
+          },
+          {
+            "name": "Integration smoke tests",
+            "desc": "Start: 2026-02-21; End: 2026-02-24; Depends on: Search and filtering.",
+            "due": "2026-02-24T16:00:00Z",
+            "isArchived": false,
+            "pos": 4096,
+            "labels": [
+              { "name": "Testing", "color": "yellow" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "In Progress",
+        "isArchived": false,
+        "pos": 3072,
+        "cards": [
+          {
+            "name": "Stabilize import/export UX",
+            "desc": "Start: 2026-02-06; End: 2026-02-11; Current sprint work.",
+            "due": "2026-02-11T16:00:00Z",
+            "isArchived": false,
+            "pos": 1024,
+            "labels": [
+              { "name": "In Sprint", "color": "sky" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "QA",
+        "isArchived": false,
+        "pos": 4096,
+        "cards": [
+          {
+            "name": "Regression check for card move/archive",
+            "desc": "Start: 2026-02-12; End: 2026-02-13; Verify no API regressions.",
+            "due": "2026-02-13T15:00:00Z",
+            "isArchived": false,
+            "pos": 1024,
+            "labels": [
+              { "name": "QA", "color": "lime" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Done",
+        "isArchived": false,
+        "pos": 5120,
+        "cards": [
+          {
+            "name": "Project bootstrap",
+            "desc": "Initial WinForms setup and Trello API client base.",
+            "due": "2026-02-05T16:00:00Z",
+            "isArchived": false,
+            "pos": 1024,
+            "labels": [
+              { "name": "Done", "color": "green" }
+            ]
+          },
+          {
+            "name": "Legacy JSON parser prototype",
+            "desc": "Archived historical task kept for traceability.",
+            "due": "2026-01-20T16:00:00Z",
+            "isArchived": true,
+            "pos": 2048,
+            "labels": [
+              { "name": "Legacy", "color": "black" }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Old Archive",
+        "isArchived": true,
+        "pos": 6144,
+        "cards": [
+          {
+            "name": "Deprecated drag-drop experiment",
+            "desc": "Old experiment; intentionally archived list+card for restore testing.",
+            "due": "2025-12-15T16:00:00Z",
+            "isArchived": true,
+            "pos": 1024,
+            "labels": [
+              { "name": "Archive", "color": "pink" }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
